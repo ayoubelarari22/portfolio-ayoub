@@ -14,20 +14,29 @@ const PROJECTS = [
   {
     emoji: "🍽️",
     thumb: "thumb-resto",
-    title: "Restaurant",
-    desc: "Menu en ligne, galerie photos, réservation et localisation.",
-    chips: ["Vitrine", "Réservation"],
-    link: "#contact",
-    linkLabel: "Je veux ce type de site →",
+    title: "Restaurant — Le Jardin",
+    desc: "Site vitrine avec menu, présentation du lieu, horaires et réservation.",
+    chips: ["Vitrine", "Menu", "Réservation"],
+    link: "/demos/restaurant",
+    linkLabel: "Voir la démo →",
   },
   {
     emoji: "💇",
     thumb: "thumb-salon",
-    title: "Salon de coiffure & beauté",
-    desc: "Présentation des services, tarifs et prise de rendez-vous.",
-    chips: ["Services", "RDV"],
-    link: "#contact",
-    linkLabel: "Je veux ce type de site →",
+    title: "Salon de beauté — Studio Élégance",
+    desc: "Présentation des services, tarifs et prise de rendez-vous en ligne.",
+    chips: ["Services", "Tarifs", "RDV"],
+    link: "/demos/salon",
+    linkLabel: "Voir la démo →",
+  },
+  {
+    emoji: "🦷",
+    thumb: "thumb-clinic",
+    title: "Clinique dentaire — Dentacare",
+    desc: "Présentation des soins, équipe, horaires et prise de rendez-vous.",
+    chips: ["Soins", "Confiance", "RDV"],
+    link: "/demos/clinique",
+    linkLabel: "Voir la démo →",
   },
 ];
 
@@ -72,7 +81,8 @@ export default function Projects() {
         })}
       </div>
       <Reveal className="projects-note" as="p">
-        💡 Les exemples ci-dessus seront bientôt remplacés par vos vrais projets clients.
+        👆 Cliquez sur une démo pour la voir en action. Votre futur site pourrait
+        ressembler à ça — ou être 100% sur-mesure.
       </Reveal>
     </section>
   );
